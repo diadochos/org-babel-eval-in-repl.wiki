@@ -22,8 +22,9 @@ If you write the following code in your .emacs.d:
       (apply org-fun args)))
   (advice-add 'org-meta-return :around #'org-meta-return-around)
 ```
+Thanks to @theldoria!
 ### Example 2. One magic key
-Copy the following and `M-<return>` will be the magic key (see function comment). Thanks for @theldoria
+Copy the following and `M-<return>` will be the magic key (see function comment).
 ``` emacs-lisp
   (defun org-meta-return-around (org-fun &rest args)
     "Run `ober-eval-in-repl' if in source code block,
@@ -40,3 +41,4 @@ and `org-meta-return' otherwise."
       (apply org-fun args)))
   (advice-add 'org-meta-return :around #'org-meta-return-around)
 ```
+Thanks to @theldoria!
