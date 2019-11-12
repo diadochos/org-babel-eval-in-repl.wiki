@@ -1,6 +1,8 @@
 Welcome to the org-babel-eval-in-repl wiki!
 
-## Usage examples
+## Example org-mode files
+
+## Example configurations (keybindings)
 ### Example 1. More integrated to org-mode
 If you write the following code in your .emacs.d:
 - C-<return> will run the code under the cursor if in a source or example block.
