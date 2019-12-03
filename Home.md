@@ -1,7 +1,7 @@
 Welcome to the org-babel-eval-in-repl wiki!
 
 ## Example org-mode files
-#### Async execution of shell code blocks (with session specification)
+#### Async shell code blocks (with multiple sessions)
 ```org-mode
 #+BEGIN_SRC sh :session *sh1*
 echo 1
@@ -11,6 +11,7 @@ echo 1
 echo 2
 #+END_SRC
 ```
+To enable multiple sessions, you may need to update `eval-in-repl`.
 
 ## Example configurations (keybindings)
 #### Example 1. More integrated to org-mode
