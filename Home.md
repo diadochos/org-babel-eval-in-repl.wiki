@@ -11,7 +11,7 @@ echo 1
 echo 2
 #+END_SRC
 ```
-To enable multiple sessions, you may need to update `eval-in-repl`.
+To enable multiple sessions, you may need to update the `eval-in-repl` package.
 
 ## Example configurations (keybindings)
 #### Example 1. More integrated to org-mode
