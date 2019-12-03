@@ -1,9 +1,19 @@
 Welcome to the org-babel-eval-in-repl wiki!
 
 ## Example org-mode files
+#### Async execution of shell code blocks (with session specification)
+```org-mode
+#+BEGIN_SRC sh :session *sh1*
+echo 1
+#+END_SRC
+
+#+BEGIN_SRC sh :session *sh1*
+echo 2
+#+END_SRC
+```
 
 ## Example configurations (keybindings)
-### Example 1. More integrated to org-mode
+#### Example 1. More integrated to org-mode
 If you write the following code in your .emacs.d:
 - C-<return> will run the code under the cursor if in a source or example block.
 - C-<return> will work the same as usual if outside a source or example block.
@@ -25,7 +35,7 @@ If you write the following code in your .emacs.d:
   (advice-add 'org-meta-return :around #'org-meta-return-around)
 ```
 Thanks to @theldoria!
-### Example 2. One magic key
+#### Example 2. One magic key
 Copy the following and `M-<return>` will be the magic key (see function comment).
 ``` emacs-lisp
   (defun org-meta-return-around (org-fun &rest args)
